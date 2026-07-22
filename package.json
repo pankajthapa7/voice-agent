@@ -1,0 +1,10 @@
+{
+  "name": "voice-agent-monorepo",
+  "private": true,
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "npm run dev:backend",
+    "dev:all": "start \"backend\" cmd /k \"cd backend && npm run dev\" & start \"frontend\" cmd /k \"cd frontend && npm run dev\""
+  }
+}
